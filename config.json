@@ -1,0 +1,57 @@
+{
+  "ping_count": 8,
+  "net_interval_sec": 12,
+  "sys_interval_sec": 3,
+  "targets": {
+    "网关": "192.168.1.1",
+    "抖音": "live.douyin.com",
+    "B站": "live.bilibili.com"
+  },
+  "tiers": [
+    {
+      "name": "标准档",
+      "bitrate": 6000
+    },
+    {
+      "name": "高峰档",
+      "bitrate": 5000
+    },
+    {
+      "name": "拥塞档",
+      "bitrate": 4000
+    }
+  ],
+  "downgrade": {
+    "loss_pct": 2.0,
+    "jitter_ms": 15.0,
+    "sustain_cycles": 2
+  },
+  "upgrade": {
+    "loss_pct": 1.0,
+    "jitter_ms": 8.0,
+    "sustain_cycles": 10
+  },
+  "gpu_temp_warn": 82,
+  "peak_hours": {
+    "enabled": true,
+    "start": 20,
+    "end": 23,
+    "max_tier_index": 1
+  },
+  "uplink_mbps": 8.8,
+  "uplink_ratio": 0.6,
+  "protocol_overhead": 1.1,
+  "game_processes": [
+    "r5apex",
+    "r5apex_dx12",
+    "cs2",
+    "DeltaForceClient"
+  ],
+  "companion_processes": [
+    "webcast_mate",
+    "直播伴侣"
+  ],
+  "upload_test_bytes": 5000000,
+  "upload_url": "https://speed.cloudflare.com/__up",
+  "active_platform": "抖音"
+}
