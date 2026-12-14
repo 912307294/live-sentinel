@@ -51,7 +51,7 @@ python analyze_log.py sentinel.log
 
 | 字段 | 含义 |
 |---|---|
-| `targets` | 探测目标：网关 IP、抖音 / B 站域名 |
+| `targets` | 探测目标：网关 IP（仓库内置为示例值，需按自己的路由器地址改）、抖音 / B 站域名 |
 | `tiers` | 码率档位表（名称 + kbps） |
 | `downgrade` / `upgrade` | 降档 / 升档的丢包、抖动阈值与持续周期数 |
 | `peak_hours` | 高峰时段与最高允许档位 |
